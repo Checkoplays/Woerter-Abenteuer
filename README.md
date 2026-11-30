@@ -1,0 +1,8 @@
+# Wörter-Abenteuer – erster funktionsfähiger Stand
+1. ZIP entpacken. Auf github.com ein neues öffentliches Repository erstellen.
+2. Alle entpackten Dateien direkt in dessen Hauptverzeichnis hochladen (Add file → Upload files → Commit changes).
+3. Settings → Pages → Deploy from a branch → main → / (root) → Save.
+4. Die angezeigte HTTPS-Adresse in Chrome auf Android öffnen. Im Menü „Zum Startbildschirm hinzufügen“ bzw. „App installieren“ wählen.
+5. Nach dem ersten vollständigen Laden Flugmodus aktivieren und erneut öffnen. Auch die deutsche Sprachausgabe testen. Diese hängt vom installierten Android-Sprachpaket und Browser ab. Ggf. deutsche Offline-Stimme in Androids Text-in-Sprache-Einstellungen installieren.
+
+Die App speichert Daten lokal im Browser; bei Löschung der Websitedaten gehen sie verloren. Regelmäßig im Bereich Profile & Lernwörter exportieren. Autokorrektur und Wortvorschläge ggf. in der Android-Tastatur deaktivieren. Keine externen Bibliotheken. Die Grafiken sind einfache Vektorillustrationen, keine fertigen 3D-Renderings. Keine echte Weltkarte oder Freischaltmechanik in diesem Stand. Die Lernwortliste ist für alle Profile gemeinsam, die Statistik getrennt.
