@@ -8,3 +8,6 @@
 Die App speichert Daten lokal im Browser; bei Löschung der Websitedaten gehen sie verloren. Regelmäßig im Bereich Profile & Lernwörter exportieren. Autokorrektur und Wortvorschläge ggf. in der Android-Tastatur deaktivieren. Keine externen Bibliotheken. Die Grafiken sind einfache Vektorillustrationen, keine fertigen 3D-Renderings. Keine echte Weltkarte oder Freischaltmechanik in diesem Stand. Die Lernwortliste ist für alle Profile gemeinsam, die Statistik getrennt.
 
 Version 2: Alle Dateien im Hauptverzeichnis ersetzen bzw. hinzufügen. Lernstand bleibt bei gleicher URL und unverändertem Browser erhalten. Neue Bilddateien und MP3s werden offline zwischengespeichert. Klangwelt erlaubt getrennte Lautstärke. Nach Update online öffnen, anschließend neu starten und Flugmodus testen. Grafiken sind gerenderte 3D-Stilbilder, keine Echtzeit-3D-Modelle. Musik ist eine eigens synthetisierte Instrumental-Schleife.
+
+## Version 2.1
+Kompaktes Hauptmenü, flexible Missionsansicht, interne Dialoge, Update-Prüfung in Einstellungen. Alle Dateien in das bestehende Repository hochladen. Bei sehr kleinen Displays bleibt internes Scrollen möglich. Bestehende lokale Daten werden unverändert verwendet. Android-Gerätetest steht aus.
